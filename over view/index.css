@@ -1,0 +1,25 @@
+.container{
+    border: 1px solid blue;
+    margin: 3px 0;
+    background-color: sandybrown;
+    padding: 8px
+
+    /* border: 2px solid blue;
+    border-top-width: 1px;
+    border-top-color: aquamarine;
+    border-bottom-width: 1px;
+    border-top-color: rgb(4, 254, 8);
+    border-left-width: 1px;
+    border-top-color: rgb(12, 176, 78);
+    border-right-width: 1px;
+    border-top-color: rgb(228, 5, 5);
+    border-top-style: dotted; */
+}
+
+.bg{
+    background-color: brown;
+}
+
+.text-success{
+    background:violet;
+}
